@@ -39,3 +39,31 @@ atau pakai prompt MotionSites di folder `motionsites-free/`.
   Super Mario → Press Start 2P · Minecraft → Silkscreen · Pokemon → Titan One · Fortnite → Wallpoet ·
   Adidas → ITC Avant Garde (dimodifikasi) · Adobe → Myriad (basis) · Airbnb → Cereal (terverifikasi) ·
   Google/Alphabet → Product Sans (terverifikasi) · BBC → Gill Sans (terdekat) · Best Buy → Futura (terdekat)
+
+## Panen 1 Des 2026 — sumber daya prompt baru (tautan saja / belum diarsip per prompt)
+
+## 7. Meigen.ai — Meigen
+- URL: https://meigen.ai
+- Apa: galeri prompt gambar/video siap salin (disebut di Threads oleh @simplydigital.gr, 11 Jun 2026).
+- Status putaran ini: dicatat sebagai tautan sumber daya; belum diarsipkan per prompt.
+
+## 8. Yesand.ai — Yesand
+- URL: https://yesand.ai
+- Apa: hub tren AI viral + prompt terkait (disebut di Threads yang sama).
+- Status: tautan sumber daya saja.
+
+## 9. youmind.com/prompts — YouMind Prompts
+- URL: https://youmind.com/prompts
+- Apa: pustaka 20.000+ prompt, disaring per model (GPT Image, Seedance, Gemini). Versi GitHub-nya (YouMind-OpenLab) SUDAH diarsipkan sebagian di kategori `image/nano-banana-pro/`.
+
+## 10. fillprompt — haritel97/fillprompt (GitHub)
+- URL: https://github.com/haritel97/fillprompt
+- Apa: 9.500+ prompt gambar/video/teks siap salin, tanpa akun/paywall (klaim situsnya).
+- Status: tautan sumber daya; kandidat panen berikutnya.
+
+## 11. PromptVault — WindCoreAI/ai-prompt-library
+- URL: https://windcoreai.github.io/ai-prompt-library
+- Apa: pustaka prompt open-source; ±31 contoh gratis publik, sisanya paket premium (tidak diambil).
+
+## 12. Halaman Veo lain (sudah ada yang diarsip dari Toybox)
+- SeaArt (seaart.ai/blog/veo-3-1-prompts), Cliprise (cliprise.app/learn/guides/model-guides/veo-3-prompts), Media.io (media.io/ai-prompts/veo3-prompts.html): halaman prompt Veo publik — kandidat panen berikutnya, belum diarsip putaran ini.
