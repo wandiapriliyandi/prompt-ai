@@ -28,9 +28,13 @@ Dikumpulkan dari Threads/sosmed dan prompt yang sudah terbukti dipakai sendiri.
 - [Prompt Sosial — indeks](social/README.md) — 13 prompt menulis postingan Threads teks penuh dari Ainanza.
 
 ### Panen 1 Des 2026 — ringkasan
-- Baru: **41 prompt teks penuh** (ChatGPT 12, Veo 3 8, Nano Banana Pro 8, Threads 13). Total bank sekarang: **74 berkas prompt**.
+- Baru: **41 prompt teks penuh** (ChatGPT 12, Veo 3 8, Nano Banana Pro 8, Threads 13). Total bank setelah putaran itu: **74 berkas prompt**.
 - Dicari juga lewat Threads (@simplydigital.gr dkk) & web: Meigen.ai, Yesand.ai, YouMind Prompts, fillprompt, PromptVault — dicatat sebagai tautan sumber daya di [sumber-inspirasi.md](web-design/sumber-inspirasi.md) (belum diarsipkan per prompt putaran ini).
 - Aturan tetap: hanya prompt gratis & publik; yang terkunci login/premium TIDAK diterobos — dicatat preview/tautan saja.
+
+### Motion / Animasi (baru, 1 Des 2026 — dari Threads @mengto)
+- [Prompt Motion — indeks](motion/README.md) — 2 prompt film motion teks penuh dari prompt-motion.com. Tujuh sumber lain dari postingan yang sama (HyperFrames, Emil Kowalski/aiforui, DesignBookmark Motion, Remotion, Blender Skills, Motion, Motion Canvas) dicatat sebagai tautan sumber daya di sumber-inspirasi — berupa skill/framework, bukan teks prompt lepas.
+- Total bank sekarang: **76 berkas prompt**.
 
 ## Cara pakai
 1. Buka berkas prompt-nya, salin seluruh teks.

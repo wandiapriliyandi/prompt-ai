@@ -67,3 +67,46 @@ atau pakai prompt MotionSites di folder `motionsites-free/`.
 
 ## 12. Halaman Veo lain (sudah ada yang diarsip dari Toybox)
 - SeaArt (seaart.ai/blog/veo-3-1-prompts), Cliprise (cliprise.app/learn/guides/model-guides/veo-3-prompts), Media.io (media.io/ai-prompts/veo3-prompts.html): halaman prompt Veo publik — kandidat panen berikutnya, belum diarsip putaran ini.
+
+## Panen Motion 1 Des 2026 — postingan Threads @mengto "Motion skills that I find helpful for animating UI"
+
+Sumber daftar: postingan Threads @mengto (30 Nov 2026). Dua tautan terpotong di tangkapan layar berhasil ditemukan: aiforui.dev/skills dan designbookmark.com/motion.
+
+## 13. prompt-motion.com — Prompt Motion
+- URL: https://prompt-motion.com
+- Apa: galeri video motion buatan Claude (kebanyakan Opus), tiap video tampil dengan prompt/skill lengkap di sampingnya + tombol Copy.
+- Status: SUDAH diarsipkan 2 prompt teks penuh di kategori `motion/prompt-motion/` (sisanya kandidat panen berikutnya).
+
+## 14. HyperFrames — heygen-com/hyperframes (GitHub)
+- URL: https://github.com/heygen-com/hyperframes
+- Apa: framework HeyGen "tulis HTML, render jadi MP4", dibuat untuk agen; 9 skill agen publik (Apache 2.0) + MCP.
+- Prompt: TIDAK diarsipkan — isinya skill/framework (instruksi agen panjang), bukan prompt lepas. Tautan sumber daya saja.
+
+## 15. aiforui.dev/skills — Emil Kowalski Skills
+- URL: https://aiforui.dev/skills (repo: https://github.com/emilkowalski/skills, lisensi MIT)
+- Apa: 12+ skill animasi UI untuk agen: animate, review-animations, choreograph, animation-vocabulary, gestures, apple-design, dll. Tautan terpotong di tangkapan layar = halaman skills ini.
+- Prompt: TIDAK diarsipkan — SKILL.md per skill 13–16 KB (instruksi agen), bukan prompt lepas. Tautan sumber daya saja.
+
+## 16. designbookmark.com/motion — DesignBookmark Motion
+- URL: https://designbookmark.com/motion
+- Apa: ±76–83 komponen UI animasi yang jalan langsung di halaman; tiap kartu punya tombol "Copy for Claude / Codex / Copy code".
+- Prompt: TIDAK diarsipkan putaran ini — teks prompt dibangkitkan tombol salin di sisi klien (tidak tampil sebagai teks terbuka di sumber halaman yang bisa diverifikasi). Tautan sumber daya saja.
+
+## 17. Remotion Skills — remotion-dev/skills (GitHub)
+- URL: https://github.com/remotion-dev/skills (dok: https://www.remotion.dev/docs/agents/skills)
+- Apa: 13 skill agen resmi Remotion (video dari React): remotion-best-practices, remotion-create, remotion-maps, remotion-captions, dll.
+- Prompt: TIDAK diarsipkan — lisensi repo skills tidak dinyatakan jelas (Remotion memakai lisensi khususnya sendiri). Tautan sumber daya saja.
+
+## 18. Blender Skills
+- Apa: skill Blender untuk agen (alur kerja Blender via Python/MCP). Postingan @mengto tidak menyebut repo spesifik; kandidat publik yang ditemukan: TMHSDigital/Blender-Developer-Tools (26 skills), roble3/cc-blender-skill (MIT, 32 skills), ifBars/blender-agent-studio.
+- Prompt: TIDAK diarsipkan — sumber pastinya tidak terkonfirmasi dari postingan. Tautan sumber daya saja.
+
+## 19. Motion — motion.dev
+- URL: https://motion.dev
+- Apa: pustaka animasi web (dulu Framer Motion): layout transitions, springs, gestures. Dokumentasi & contoh kode.
+- Prompt: TIDAK ADA — pustaka/framework, bukan koleksi prompt.
+
+## 20. Motion Canvas — motioncanvas.io
+- URL: https://motioncanvas.io
+- Apa: framework TypeScript untuk video penjelasan animasi berbasis kode (code-driven explainers).
+- Prompt: TIDAK ADA — framework/dokumentasi saja.
