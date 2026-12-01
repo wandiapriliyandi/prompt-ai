@@ -110,3 +110,30 @@ Sumber daftar: postingan Threads @mengto (30 Nov 2026). Dua tautan terpotong di 
 - URL: https://motioncanvas.io
 - Apa: framework TypeScript untuk video penjelasan animasi berbasis kode (code-driven explainers).
 - Prompt: TIDAK ADA — framework/dokumentasi saja.
+
+## Panen Motion 1 Des 2026 (2) — postingan Threads @tooolddeck "Best sites for Claude motion prompts"
+
+## 21. createmotion.io — Motif / CreateMotion
+- URL: https://createmotion.io
+- Apa: galeri "Motion Videos Made with Claude" (klaim 4.941 video; ±861 dengan prompt).
+- Status: tautan sumber daya — pustaka yang sama dengan prompt-motion/li-evan (contoh terverifikasi: video "Shape morphing through UI states" @twoclipping = prompt One-Shape UI Morph yang SUDAH diarsipkan dari li-evan). Tidak diarsipkan ulang agar tidak dobel.
+
+## 22. academy.codearia.com/en/apps/motion-prompts — Codearia Motion Prompt Library
+- URL: https://academy.codearia.com/en/apps/motion-prompts
+- Apa: 306 klip motion buatan kode + prompt-nya; 212 terbuka untuk semua, ±40% terkunci Pro (yang Pro TIDAK diambil/diterobos).
+- Status: 3 prompt diarsipkan dari panduan GRATIS mereka "Video as Code" di kategori `motion/codearia/`; pustaka klipnya sendiri = tautan sumber daya (teks prompt dimuat via aplikasi, tidak tampil terbuka di sumber halaman).
+
+## 23. li-evan.github.io/awesome-opus-5.5-video-prompts — Awesome Opus 5.5 Video Prompts
+- URL: https://li-evan.github.io/awesome-opus-5.5-video-prompts/ (repo: https://github.com/Li-Evan/awesome-opus-5.5-video-prompts)
+- Apa: 334 prompt video Opus 5.5 dari 302 kreator, disalin kata per kata. Tautan terpotong di tangkapan layar = alamat ini.
+- Status: SUDAH diarsipkan 5 prompt teks penuh di `motion/awesome-opus/`.
+
+## 24. motion-graphics.org — Viral AI Motion Graphics & Prompts
+- URL: https://motion-graphics.org (halaman prompt: https://motion-graphics.org/prompts)
+- Apa: peringkat 180 video motion Claude terlaris; 50 dengan prompt kreator; halaman /prompts menampilkan beberapa prompt penuh secara terbuka.
+- Status: SUDAH diarsipkan 3 prompt teks penuh di `motion/motion-graphics-org/`. CATATAN DEDUP: 1 prompt mereka ("A structured product launch film") ternyata sama persis dengan Photo Print App Launch Film @twoclipping yang sudah ada dari Prompt Motion — dibuang, tidak didobelkan.
+
+## 25. scenes.design — Scenes
+- URL: https://scenes.design
+- Apa: 282 adegan motion siap salin-tempel ("copy-ready animation prompts"), kategori 3D, App UI, Charts, Logos, Product Launch, dll; ada konektor untuk Claude.
+- Status: tautan sumber daya — situs aplikasi (JS); teks prompt tidak tampil sebagai teks terbuka yang bisa diverifikasi dari sumber halaman putaran ini.
