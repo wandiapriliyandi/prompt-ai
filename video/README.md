@@ -10,3 +10,11 @@
 - [Veo 3 — Food truck in three shots](veo-3/food-truck-in-three-shots.md)
 - [Veo 3 — Two clay mice split a crumb](veo-3/two-clay-mice-split-a-crumb.md)
 - [Veo 3 — Cafe owner at opening time](veo-3/cafe-owner-at-opening-time.md)
+
+## fillprompt (baru, 1 Des 2026 — via AI Threads)
+- [Frozen Time and Rewind in a 1950s Diner](fillprompt/frozen-time-and-rewind-in-a-1950s-diner.md)
+- [Seoul Summer Night Vlog](fillprompt/seoul-summer-night-vlog.md)
+- [Modern home interior tour with floor-plan overlays](fillprompt/modern-home-interior-tour-with-floor-plan-overlays.md)
+- [Mini DV Coffee ASMR Vlog](fillprompt/mini-dv-coffee-asmr-vlog.md)
+- [Swordswoman duels a skeletal wraith on a ruined shore](fillprompt/swordswoman-duels-a-skeletal-wraith-on-a-ruined-shore.md)
+- [Rainy Morning Coffee and a Walk to University](fillprompt/rainy-morning-coffee-and-a-walk-to-university.md)

@@ -14,3 +14,8 @@
 - [Act as Financial Analyst](roles/act-as-financial-analyst.md)
 - [Act as UX/UI Developer](roles/act-as-ux-ui-developer.md)
 - [Act as SEO specialist](roles/act-as-seo-specialist.md)
+
+## fillprompt (baru, 1 Des 2026 — via AI Threads)
+- [Agility Story](fillprompt/agility-story.md)
+- [AI](fillprompt/ai.md)
+- [Analyze Bill](fillprompt/analyze-bill.md)

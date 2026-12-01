@@ -10,3 +10,8 @@
 - [Nano Banana Pro — Vintage Patent Document for an Invention](nano-banana-pro/vintage-patent-document-for-an-invention.md)
 - [Nano Banana Pro — Chalkboard-style AI news summary](nano-banana-pro/chalkboard-style-ai-news-summary.md)
 - [Nano Banana Pro — Detailed mirror-selfie otaku room scene](nano-banana-pro/detailed-mirror-selfie-otaku-room-scene.md)
+
+## fillprompt (baru, 1 Des 2026 — via AI Threads)
+- [Create ONE final image](fillprompt/create-one-final-image.md)
+- [Act as a high-end sports graphic designer creating a conceptual tribute…](fillprompt/act-as-a-high-end-sports-graphic-designer-creating-a-concept.md)
+- [A hyper-realistic 3D travel guide infographic poster for [COUNTRY]](fillprompt/a-hyper-realistic-3d-travel-guide-infographic-poster-for-cou.md)
