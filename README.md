@@ -34,7 +34,7 @@ Dikumpulkan dari Threads/sosmed dan prompt yang sudah terbukti dipakai sendiri.
 
 ### Motion / Animasi (baru, 1 Des 2026 — dari Threads @mengto)
 - [Prompt Motion — indeks](motion/README.md) — 2 prompt film motion teks penuh dari prompt-motion.com. Tujuh sumber lain dari postingan yang sama (HyperFrames, Emil Kowalski/aiforui, DesignBookmark Motion, Remotion, Blender Skills, Motion, Motion Canvas) dicatat sebagai tautan sumber daya di sumber-inspirasi — berupa skill/framework, bukan teks prompt lepas.
-- Total bank sekarang: **94 berkas prompt** (putaran @tooolddeck: +11 motion; putaran tag product-ui Prompt Motion: +7 teks penuh dari 109 entri bertanda product-ui, 3 entri tipe skill = preview only).
+- Total bank sekarang: **106 berkas prompt** (putaran @tooolddeck: +11 motion; tag product-ui Prompt Motion: +7; putaran AI Threads: +12 dari fillprompt — video 6, gambar 3, teks 3).
 
 ## Cara pakai
 1. Buka berkas prompt-nya, salin seluruh teks.

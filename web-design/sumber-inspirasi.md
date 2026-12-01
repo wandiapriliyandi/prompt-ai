@@ -59,7 +59,7 @@ atau pakai prompt MotionSites di folder `motionsites-free/`.
 ## 10. fillprompt — haritel97/fillprompt (GitHub)
 - URL: https://github.com/haritel97/fillprompt
 - Apa: 9.500+ prompt gambar/video/teks siap salin, tanpa akun/paywall (klaim situsnya).
-- Status: tautan sumber daya; kandidat panen berikutnya.
+- Status: SUDAH dipanen 1 Des 2026 (putaran AI Threads, lead dari @mwrazzuwan): 12 prompt teks penuh diarsipkan (video/fillprompt 6, image/fillprompt 3, chatgpt/fillprompt 3) — dipilih dari koleksi asal non-YouMind/non-prompts.chat agar tidak dobel dengan isi bank.
 
 ## 11. PromptVault — WindCoreAI/ai-prompt-library
 - URL: https://windcoreai.github.io/ai-prompt-library
@@ -137,3 +137,27 @@ Sumber daftar: postingan Threads @mengto (30 Nov 2026). Dua tautan terpotong di 
 - URL: https://scenes.design
 - Apa: 282 adegan motion siap salin-tempel ("copy-ready animation prompts"), kategori 3D, App UI, Charts, Logos, Product Launch, dll; ada konektor untuk Claude.
 - Status: tautan sumber daya — situs aplikasi (JS); teks prompt tidak tampil sebagai teks terbuka yang bisa diverifikasi dari sumber halaman putaran ini.
+
+## Panen AI Threads 1 Des 2026 — lead dari komunitas AI Threads & postingan Threads
+
+Daftar situs dari postingan-postingan Threads (komunitas AI Threads dkk). Yang sudah dipanen putaran ini: fillprompt (lihat no. 10). Sisanya tautan sumber daya / kandidat berikutnya:
+
+## 26. PromptVerse
+- Apa: aplikasi pustaka prompt (klaim 100.000+ prompt) — disebut @audububa_ di Threads.
+- Status: tautan sumber daya.
+
+## 27. Promptly AI
+- Apa: aplikasi web prompt library + playground + ekstensi Chrome — disebut @simplydigital.gr.
+- Status: tautan sumber daya.
+
+## 28. Whaletail · OpenPromptLib · AISpotNav
+- Apa: tiga situs sumber prompt dari daftar @mwrazzuwan ("Hidden Websites You Should Know").
+- Status: tautan sumber daya; belum dicek satu-satu.
+
+## 29. PromptHero · FlowGPT · SnackPrompt · Anthropic Prompt Library · God of Prompt
+- Apa: lima pustaka prompt dari daftar @ausadcreatives di Threads. FlowGPT/SnackPrompt umumnya butuh login untuk teks penuh — tidak diterobos.
+- Status: tautan sumber daya.
+
+## 30. prompt-llama.com
+- Apa: diklaim pustaka prompt gambar gratis terbesar — disebut @ninjaaitools/@emdottech.
+- Status: tautan sumber daya; kandidat cek berikutnya.
