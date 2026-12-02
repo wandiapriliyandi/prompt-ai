@@ -15,3 +15,6 @@
 - [Create ONE final image](fillprompt/create-one-final-image.md)
 - [Act as a high-end sports graphic designer creating a conceptual tribute…](fillprompt/act-as-a-high-end-sports-graphic-designer-creating-a-concept.md)
 - [A hyper-realistic 3D travel guide infographic poster for [COUNTRY]](fillprompt/a-hyper-realistic-3d-travel-guide-infographic-poster-for-cou.md)
+
+## adudu-lab (baru, 2 Des 2026 — via Instagram)
+- [Ubah Foto Biasa Jadi Poster Estetik Duotone Vintage (Gaya Teknis)](adudu-lab/foto-jadi-poster-estetik-duotone-vintage.md)
