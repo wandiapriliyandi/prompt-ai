@@ -18,3 +18,16 @@
 
 ## adudu-lab (baru, 2 Des 2026 — via Instagram)
 - [Ubah Foto Biasa Jadi Poster Estetik Duotone Vintage (Gaya Teknis)](adudu-lab/foto-jadi-poster-estetik-duotone-vintage.md)
+
+## gaya-poster (baru, 5 Des 2026 — susunan Orion, pasangan gaya teknis adudu-lab)
+10 prompt ubah foto jadi poster, 1 gaya = 1 berkas, pola pakai sama dengan prompt adudu-lab:
+- [Ubah Foto Jadi Poster Blueprint (Gambar Kerja Biru)](gaya-poster/foto-jadi-poster-blueprint.md)
+- [Ubah Foto Jadi Poster Plat Ilmiah Engraving (Ukiran Atlas Lama)](gaya-poster/foto-jadi-poster-plat-ilmiah-engraving.md)
+- [Ubah Foto Jadi Poster Peta / Infografis Vintage](gaya-poster/foto-jadi-poster-peta-vintage.md)
+- [Ubah Foto Jadi Poster Wisata Retro (Travel Poster 1930-an)](gaya-poster/foto-jadi-poster-wisata-retro.md)
+- [Ubah Foto Jadi Poster Risograph Duotone (Tanpa Anotasi)](gaya-poster/foto-jadi-poster-risograph-duotone.md)
+- [Ubah Foto Jadi Poster Ukiyo-e Jepang (Cetak Balok Kayu)](gaya-poster/foto-jadi-poster-ukiyo-e-jepang.md)
+- [Ubah Foto Jadi Poster Swiss / Bauhaus (Geometris Minimalis)](gaya-poster/foto-jadi-poster-swiss-bauhaus.md)
+- [Ubah Foto Jadi Poster Double Exposure (Siluet Berisi Pemandangan)](gaya-poster/foto-jadi-poster-double-exposure.md)
+- [Ubah Foto Jadi Poster Sketsa Tinta (Line Art Satu Warna)](gaya-poster/foto-jadi-poster-sketsa-tinta.md)
+- [Ubah Foto Jadi Poster Film Sinematik](gaya-poster/foto-jadi-poster-film-sinematik.md)
