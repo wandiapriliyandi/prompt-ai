@@ -32,3 +32,24 @@
 - [Ubah Foto Jadi Poster Sketsa Tinta (Line Art Satu Warna)](gaya-poster/foto-jadi-poster-sketsa-tinta.md)
 - [Ubah Foto Jadi Poster Film Sinematik](gaya-poster/foto-jadi-poster-film-sinematik.md)
 - [Ubah Foto Jadi Poster Lukisan Cat Minyak Klasik](gaya-poster/foto-jadi-poster-lukisan-cat-minyak.md)
+
+## gaya-seni (baru, 5 Des 2026 — susunan Orion, gaya seni umum)
+14 prompt ubah foto mengikuti gaya seni umum, dikelompokkan per kategori keluarga gaya. Beda dengan gaya-poster: di sini yang diubah gayanya, bukan format pajangannya.
+
+Keluarga Klasik (aliran lukisan):
+- [Ubah Foto Jadi Gaya Realisme](gaya-seni/foto-jadi-gaya-realisme.md)
+- [Ubah Foto Jadi Gaya Impresionisme](gaya-seni/foto-jadi-gaya-impresionisme.md)
+- [Ubah Foto Jadi Gaya Ekspresionisme](gaya-seni/foto-jadi-gaya-ekspresionisme.md)
+- [Ubah Foto Jadi Gaya Romantisisme](gaya-seni/foto-jadi-gaya-romantisisme.md)
+- [Ubah Foto Jadi Gaya Surealisme](gaya-seni/foto-jadi-gaya-surealisme.md)
+- [Ubah Foto Jadi Gaya Kubisme](gaya-seni/foto-jadi-gaya-kubisme.md)
+- [Ubah Foto Jadi Gaya Abstrak](gaya-seni/foto-jadi-gaya-abstrak.md)
+- [Ubah Foto Jadi Gaya Pop Art](gaya-seni/foto-jadi-gaya-pop-art.md)
+
+Keluarga Modern / Digital:
+- [Ubah Foto Jadi Gaya Minimalis](gaya-seni/foto-jadi-gaya-minimalis.md)
+- [Ubah Foto Jadi Gaya Flat Design (Ilustrasi Aplikasi)](gaya-seni/foto-jadi-gaya-flat-design.md)
+- [Ubah Foto Jadi Gaya Anime / Kartun](gaya-seni/foto-jadi-gaya-anime-kartun.md)
+- [Ubah Foto Jadi Gaya Pixel Art](gaya-seni/foto-jadi-gaya-pixel-art.md)
+- [Ubah Foto Jadi Gaya Low Poly (Segitiga 3D)](gaya-seni/foto-jadi-gaya-low-poly.md)
+- [Ubah Foto Jadi Gaya Cyberpunk / Vaporwave](gaya-seni/foto-jadi-gaya-cyberpunk-vaporwave.md)
