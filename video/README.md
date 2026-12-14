@@ -18,3 +18,7 @@
 - [Mini DV Coffee ASMR Vlog](fillprompt/mini-dv-coffee-asmr-vlog.md)
 - [Swordswoman duels a skeletal wraith on a ruined shore](fillprompt/swordswoman-duels-a-skeletal-wraith-on-a-ruined-shore.md)
 - [Rainy Morning Coffee and a Walk to University](fillprompt/rainy-morning-coffee-and-a-walk-to-university.md)
+
+## Hujan (baru, 14 Des 2026 — prompt Wandi + kreasi Orion, terbukti jadi video)
+- [Rumah Kayu di Tengah Sawah Saat Hujan](hujan/rumah-kayu-sawah-hujan.md) — prompt persis kiriman Wandi, landscape + portrait, penegasan kamera terkunci.
+- [Pondok Jauh di Terasering Saat Hujan (Portrait)](hujan/pondok-jauh-terasering-hujan-portrait.md) — kreasi berbeda, bangunan jauh/kecil untuk portrait, lengkap dengan rumus prompt hujannya.
